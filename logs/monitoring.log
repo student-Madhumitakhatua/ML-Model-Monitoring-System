@@ -1,0 +1,17 @@
+2026-12-27 11:59:01 | INFO     | Starting ML model monitoring alert evaluation...
+2026-12-27 11:59:01 | INFO     | [batch_1_no_drift] [DATA_VALIDATION] Passed — schema, dtypes, nulls, and ranges valid.
+2026-12-27 11:59:01 | INFO     | [batch_2_drift] [DATA_VALIDATION] Passed — schema, dtypes, nulls, and ranges valid.
+2026-12-27 11:59:01 | INFO     | [batch_3_severe_drift] [DATA_VALIDATION] Passed — schema, dtypes, nulls, and ranges valid.
+2026-12-27 11:59:01 | INFO     | [batch_1_no_drift] [DATA_DRIFT] Healthy — 0/30 features (0.0%) drifted (max_PSI=0.104).
+2026-12-27 11:59:01 | INFO     | [batch_1_no_drift] [PERFORMANCE] Healthy — accuracy=0.9912, f1=0.9930, recall=0.9930.
+2026-12-27 11:59:01 | CRITICAL | [batch_2_drift] [DATA_DRIFT] Dataset drift detected: 16/30 features (53.3%) drifted (threshold=30%, max_PSI=3.323). Top features: worst_area, worst_concavity, area_error
+2026-12-27 11:59:01 | CRITICAL | [batch_2_drift] [PERFORMANCE] Accuracy degradation detected: accuracy=0.7500 fell below threshold=0.90 (drop=0.2207 vs baseline).
+2026-12-27 11:59:01 | CRITICAL | [batch_2_drift] [PERFORMANCE] F1 score degraded: f1=0.7511 < threshold=0.88.
+2026-12-27 11:59:01 | CRITICAL | [batch_2_drift] [PERFORMANCE] Recall degraded (missed malignant/positive checks risk): recall=0.6014 < threshold=0.88.
+2026-12-27 11:59:01 | CRITICAL | [batch_2_drift] [PREDICTION_DRIFT] Prediction distribution drift detected: pred_PSI=0.8976 >= 0.20.
+2026-12-27 11:59:01 | CRITICAL | [batch_3_severe_drift] [DATA_DRIFT] Dataset drift detected: 30/30 features (100.0%) drifted (threshold=30%, max_PSI=3.518). Top features: perimeter_error, worst_area, mean_concavity
+2026-12-27 11:59:01 | CRITICAL | [batch_3_severe_drift] [PERFORMANCE] Accuracy degradation detected: accuracy=0.5351 fell below threshold=0.90 (drop=0.4356 vs baseline).
+2026-12-27 11:59:01 | CRITICAL | [batch_3_severe_drift] [PERFORMANCE] F1 score degraded: f1=0.4111 < threshold=0.88.
+2026-12-27 11:59:01 | CRITICAL | [batch_3_severe_drift] [PERFORMANCE] Recall degraded (missed malignant/positive checks risk): recall=0.2587 < threshold=0.88.
+2026-12-27 11:59:01 | CRITICAL | [batch_3_severe_drift] [PREDICTION_DRIFT] Prediction distribution drift detected: pred_PSI=1.5040 >= 0.20.
+2026-12-27 11:59:01 | INFO     | Monitoring complete. Total alerts triggered: 10

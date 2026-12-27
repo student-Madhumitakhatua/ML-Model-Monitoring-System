@@ -1,0 +1,50 @@
+[
+  {
+    "batch_id": "batch_1_no_drift",
+    "n_samples": 228,
+    "passed": true,
+    "status": "PASSED",
+    "missing_columns": [],
+    "extra_columns": [],
+    "non_numeric_columns": [],
+    "high_missing_columns": [],
+    "infinite_value_columns": [],
+    "negative_value_columns": [],
+    "has_target": true,
+    "total_missing_cells": 0,
+    "issues": [],
+    "warnings": []
+  },
+  {
+    "batch_id": "batch_2_drift",
+    "n_samples": 228,
+    "passed": true,
+    "status": "PASSED",
+    "missing_columns": [],
+    "extra_columns": [],
+    "non_numeric_columns": [],
+    "high_missing_columns": [],
+    "infinite_value_columns": [],
+    "negative_value_columns": [],
+    "has_target": true,
+    "total_missing_cells": 0,
+    "issues": [],
+    "warnings": []
+  },
+  {
+    "batch_id": "batch_3_severe_drift",
+    "n_samples": 228,
+    "passed": true,
+    "status": "PASSED",
+    "missing_columns": [],
+    "extra_columns": [],
+    "non_numeric_columns": [],
+    "high_missing_columns": [],
+    "infinite_value_columns": [],
+    "negative_value_columns": [],
+    "has_target": true,
+    "total_missing_cells": 0,
+    "issues": [],
+    "warnings": []
+  }
+]

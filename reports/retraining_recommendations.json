@@ -1,0 +1,48 @@
+[
+  {
+    "batch_id": "batch_1_no_drift",
+    "decision": "CONTINUE_MONITORING",
+    "priority": "LOW",
+    "retrain_required": false,
+    "validation_status": "PASSED",
+    "drift_detected": false,
+    "performance_degraded": false,
+    "rationale": "Data validation passed, no meaningful drift (0.0% features drifted), and performance is healthy (accuracy=99.12%, f1=99.30%).",
+    "recommended_actions": [
+      "Continue serving the current production model.",
+      "Keep scheduled batch monitoring active."
+    ]
+  },
+  {
+    "batch_id": "batch_2_drift",
+    "decision": "TRIGGER_RETRAINING_ML15",
+    "priority": "CRITICAL",
+    "retrain_required": true,
+    "validation_status": "PASSED",
+    "drift_detected": true,
+    "performance_degraded": true,
+    "rationale": "Confirmed covariate drift (53.3% features drifted; top: worst_area, worst_concavity, area_error) co-occurs with performance degradation (accuracy=75.00%, f1=75.11%).",
+    "recommended_actions": [
+      "Investigate root cause on top drifted features (calibration/sensor/domain shift).",
+      "Flag low-confidence predictions for human-in-the-loop review immediately.",
+      "Curate verified recent labeled data and trigger ML-15 retraining pipeline.",
+      "Re-tune classification threshold, validate champion vs. challenger, and canary deploy."
+    ]
+  },
+  {
+    "batch_id": "batch_3_severe_drift",
+    "decision": "TRIGGER_RETRAINING_ML15",
+    "priority": "CRITICAL",
+    "retrain_required": true,
+    "validation_status": "PASSED",
+    "drift_detected": true,
+    "performance_degraded": true,
+    "rationale": "Confirmed covariate drift (100.0% features drifted; top: perimeter_error, worst_area, mean_concavity) co-occurs with performance degradation (accuracy=53.51%, f1=41.11%).",
+    "recommended_actions": [
+      "Investigate root cause on top drifted features (calibration/sensor/domain shift).",
+      "Flag low-confidence predictions for human-in-the-loop review immediately.",
+      "Curate verified recent labeled data and trigger ML-15 retraining pipeline.",
+      "Re-tune classification threshold, validate champion vs. challenger, and canary deploy."
+    ]
+  }
+]

@@ -1,0 +1,102 @@
+[
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_2_drift",
+    "category": "DATA_DRIFT",
+    "metric": "drift_share",
+    "value": 0.5333,
+    "threshold": 0.3,
+    "message": "Dataset drift detected: 16/30 features (53.3%) drifted (threshold=30%, max_PSI=3.323). Top features: worst_area, worst_concavity, area_error"
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_2_drift",
+    "category": "PERFORMANCE",
+    "metric": "accuracy",
+    "value": 0.75,
+    "threshold": 0.9,
+    "message": "Accuracy degradation detected: accuracy=0.7500 fell below threshold=0.90 (drop=0.2207 vs baseline)."
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_2_drift",
+    "category": "PERFORMANCE",
+    "metric": "f1_score",
+    "value": 0.7511,
+    "threshold": 0.88,
+    "message": "F1 score degraded: f1=0.7511 < threshold=0.88."
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_2_drift",
+    "category": "PERFORMANCE",
+    "metric": "recall",
+    "value": 0.6014,
+    "threshold": 0.88,
+    "message": "Recall degraded (missed malignant/positive checks risk): recall=0.6014 < threshold=0.88."
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_2_drift",
+    "category": "PREDICTION_DRIFT",
+    "metric": "prediction_psi",
+    "value": 0.8976,
+    "threshold": 0.2,
+    "message": "Prediction distribution drift detected: pred_PSI=0.8976 >= 0.20."
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_3_severe_drift",
+    "category": "DATA_DRIFT",
+    "metric": "drift_share",
+    "value": 1.0,
+    "threshold": 0.3,
+    "message": "Dataset drift detected: 30/30 features (100.0%) drifted (threshold=30%, max_PSI=3.518). Top features: perimeter_error, worst_area, mean_concavity"
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_3_severe_drift",
+    "category": "PERFORMANCE",
+    "metric": "accuracy",
+    "value": 0.5351,
+    "threshold": 0.9,
+    "message": "Accuracy degradation detected: accuracy=0.5351 fell below threshold=0.90 (drop=0.4356 vs baseline)."
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_3_severe_drift",
+    "category": "PERFORMANCE",
+    "metric": "f1_score",
+    "value": 0.4111,
+    "threshold": 0.88,
+    "message": "F1 score degraded: f1=0.4111 < threshold=0.88."
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_3_severe_drift",
+    "category": "PERFORMANCE",
+    "metric": "recall",
+    "value": 0.2587,
+    "threshold": 0.88,
+    "message": "Recall degraded (missed malignant/positive checks risk): recall=0.2587 < threshold=0.88."
+  },
+  {
+    "triggered_at": "2026-12-27T06:29:01Z",
+    "severity": "CRITICAL",
+    "batch_id": "batch_3_severe_drift",
+    "category": "PREDICTION_DRIFT",
+    "metric": "prediction_psi",
+    "value": 1.504,
+    "threshold": 0.2,
+    "message": "Prediction distribution drift detected: pred_PSI=1.5040 >= 0.20."
+  }
+]

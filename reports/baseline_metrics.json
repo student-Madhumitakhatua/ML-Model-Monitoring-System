@@ -1,0 +1,15 @@
+{
+  "batch_id": "baseline_cv",
+  "timestamp": "2026-09-01",
+  "scenario": "5-Fold CV Baseline (Reference)",
+  "n_samples": 341,
+  "accuracy": 0.9706744868035191,
+  "error_rate": 0.029325513196480912,
+  "precision": 0.9678899082568807,
+  "recall": 0.985981308411215,
+  "f1_score": 0.9768518518518519,
+  "roc_auc": 0.98958716609022,
+  "prediction_positive_rate": 0.6392961876832844,
+  "actual_positive_rate": 0.6275659824046921,
+  "mean_confidence": 0.9591677898363307
+}
